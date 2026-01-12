@@ -1,0 +1,38 @@
+* {
+    background-color: aliceblue;
+}
+
+.h {
+    background-color: rgb(0, 110, 255);
+    text-align: center;
+    color: white;
+}
+
+.h p {
+    font-style: italic;
+}
+
+.title {
+    color: rgb(0, 110, 255);
+}
+
+#p1,
+#p2 {
+    color: blue;
+    font-style: italic;
+}
+
+#p3 {
+    color: red;
+    font-style: italic;
+}
+
+li::marker {
+    content: "🦷 ";
+}
+
+.ft {
+    background-color: rgb(0, 110, 255);
+    text-align: center;
+    color: white;
+}

@@ -1,0 +1,23 @@
+* {
+    background-color: #f4f4f9;
+}
+
+.h {
+    color: #1e90ff;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.p1 {
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+.p2 {
+    margin-top: 0;
+    margin-bottom: 0px;
+}
+
+.p3 {
+    margin-top: 0;
+}
